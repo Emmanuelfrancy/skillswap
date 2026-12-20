@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8f5" />
+  <meta name="description" content="Trade what you know for what you want to learn. Find your next skill swap around the world." />
+  <title>Emmanuel Francis · SkillSwap Map</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="owner.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Emmanuel Francis · SkillSwap Map"><span class="brand-mark">s<span>✳</span></span><span class="brand-owner" id="brand-owner">Emmanuel Francis<small>SKILLSWAP MAP</small></span></a>
+      <div class="side-label">YOUR SPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-view="discover"><span class="nav-icon">⌕</span><span>Discover</span><span class="nav-count">4</span></button>
+        <button class="nav-link" data-view="tree"><span class="nav-icon">⌘</span><span>My skill tree</span></button>
+        <button class="nav-link" data-view="passport"><span class="nav-icon">▤</span><span>Skill passport</span></button>
+        <button class="nav-link" data-view="sessions"><span class="nav-icon">◷</span><span>Sessions</span><span class="nav-dot"></span></button>
+      </nav>
+      <div class="side-divider"></div>
+      <div class="side-label">YOUR LEARNING PATH</div>
+      <div class="learning-path">
+        <div class="path-icon path-python">⌘</div><div class="path-copy"><strong>Python</strong><span>Level 2 · 3 of 5 lessons</span></div><div class="path-chevron">›</div>
+        <div class="path-progress"><span style="width:60%"></span></div>
+      </div>
+      <div class="learning-path">
+        <div class="path-icon path-guitar">♫</div><div class="path-copy"><strong>Guitar</strong><span>Level 1 · just started</span></div><div class="path-chevron">›</div>
+        <div class="path-progress"><span style="width:24%"></span></div>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="streak-card"><div class="streak-top"><span>✦ YOUR STREAK</span><span class="streak-flame">✳</span></div><div class="streak-number">7 <span>days</span></div><div class="streak-caption">You’re building a lovely habit.</div><div class="week-days"><i class="done">M</i><i class="done">T</i><i class="done">W</i><i class="done">T</i><i class="done">F</i><i class="done">S</i><i class="today">S</i></div></div>
+      <button class="profile-mini" data-action="profile"><span class="avatar avatar-me">E</span><span class="profile-mini-copy"><strong>Emmanuel Francis</strong><small>Seedling · 240 XP</small></span><span class="profile-more">···</span></button>
+      </div>
+    </aside>
+
+    <main class="main-content" id="home">
+      <header class="topbar"><button class="mobile-menu" id="mobile-menu" aria-label="Open menu">☰</button><div class="breadcrumb">Your space <span>/</span> <strong id="breadcrumb-current">Discover</strong></div><div class="topbar-right"><div class="global-pill"><span class="pulse"></span> 2,418 learners online</div><button class="icon-button notification" aria-label="Notifications">♧<i></i></button><span class="avatar avatar-me top-avatar">J</span></div></header>
+      <section class="content-wrap view-panel" id="discover-view">
+        <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-star">✳</span> A WORLD OF SKILLS, SHARED</div><h1>Trade skills.<br /><span>Grow together.</span></h1><p class="intro">Your next favorite thing to learn is one conversation away.</p></div><button class="button button-dark" data-action="profile"><span>✎</span> Edit my profile</button></div>
+        <div class="dashboard-grid">
+          <section class="map-card panel">
+            <div class="card-heading map-heading"><div><div class="section-kicker">AROUND THE WORLD</div><h2>Good things are happening.</h2></div><button class="map-expand" id="map-expand" title="Expand map">↗</button></div>
+            <div class="map-legend"><span><i class="legend-you"></i>You</span><span><i class="legend-match"></i>Great match</span><span><i class="legend-community"></i>Community</span><span class="map-live"><i></i> LIVE</span></div>
+            <div class="map-stage" id="map-stage">
+              <svg class="world-map" viewBox="0 0 880 410" role="img" aria-label="Illustrated world map showing skill swap connections around the globe" preserveAspectRatio="xMidYMid meet">
+                <defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#c7d4c7" opacity=".62" /></pattern><filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+                <rect x="0" y="0" width="880" height="410" fill="url(#dots)" opacity=".52" />
+                <g class="continents" fill="#e7ede3" stroke="#dde6da" stroke-width="1.2">
+                  <path d="M70 83l30-18 37 5 15 15 29-4 13 15 29 4 9 20-15 11 5 18-19 16-5 21-17 11-8 24-17 9-9 27-13 8-7-19-18-11-6-23-18-13 7-19-20-15-6-23-24-14 8-17-8-18 18-12z"/><path d="M208 243l25 4 12 18-7 19 15 16-10 24-5 30-12 20-7 24-12-10-6-30-14-25 2-31-12-16 1-18z"/><path d="M368 77l20-13 39 3 18 14 35-6 21 12 30 1 17 15 31-5 21 14 32-9 20 13 33-8 24 17 24-7 17 14 25-3 12 14 16 4 7 20-12 14-30-4-17 11-25-5-20 13-20-8-14 17-23 2-13 14-23-9-17 12-15-8-13-21 11-14-9-17-27-9-11-20-23 3-13-13-23 12-18-11-21 8-23-10-22 7-9-14-22-5-14-16-24 3-14-12-23 7-16-6-14 8-19-5-9-14z"/><path d="M454 174l18 4 13 16 20 5 8 24-10 22-12 21-15 18-12 22-15 7-9-22-13-15-8-25 8-18-2-22 11-20-1-24z"/><path d="M671 264l23-8 29 6 20 18-11 18-24 6-22-9-18-13z"/><path d="M761 325l19-5 16 11-5 20-17 6-16-11z"/><path d="M325 140l9-5 8 6-5 12-10-1z"/><path d="M626 169l11-6 10 7-4 15-12 4-8-9z"/>
+                </g>
+                <g class="map-routes"><path d="M141 145 Q265 82 381 157"/><path d="M381 157 Q454 163 515 140"/><path d="M381 157 Q402 237 472 275"/><path d="M381 157 Q552 102 688 173"/><path d="M381 157 Q579 278 713 285"/><path d="M381 157 Q258 191 222 279"/></g>
+                <g class="map-nodes" aria-hidden="true"><circle class="community-node" cx="178" cy="123" r="3"/><circle class="community-node" cx="299" cy="104" r="3"/><circle class="community-node" cx="559" cy="107" r="3"/><circle class="community-node" cx="601" cy="215" r="3"/><circle class="community-node" cx="660" cy="131" r="3"/><circle class="community-node" cx="732" cy="172" r="3"/><circle class="community-node" cx="514" cy="236" r="3"/><circle class="community-node" cx="296" cy="217" r="3"/><circle class="community-node" cx="192" cy="181" r="3"/><circle class="community-node" cx="769" cy="239" r="3"/><circle class="community-node" cx="447" cy="117" r="3"/></g>
+              </svg>
+              <button class="map-pin pin-jamie" data-person="you" style="--x:43.3%;--y:38.3%" aria-label="You, Seattle"><span>J</span></button>
+                <button class="map-pin pin-maria" data-person="maria" style="--x:53.8%;--y:67.1%" aria-label="Maria, São Paulo"><span>M</span></button>
+                <button class="map-pin pin-hiro" data-person="hiro" style="--x:78.1%;--y:42.2%" aria-label="Hiro, Tokyo"><span>H</span></button>
+                <button class="map-pin pin-amelie" data-person="amelie" style="--x:54.1%;--y:30.5%" aria-label="Amélie, Paris"><span>A</span></button>
+                <span class="map-city city-seattle">SEATTLE · YOU</span><span class="map-city city-brazil">SÃO PAULO</span><span class="map-city city-paris">PARIS</span><span class="map-city city-tokyo">TOKYO</span>
+              <div class="map-tooltip" id="map-tooltip"></div>
+            </div>
+            <div class="map-footer"><span><strong>42</strong> people in your orbit</span><button class="text-button" id="view-all">View all matches <span>→</span></button></div>
+          </section>
+
+          <section class="matches-card panel" id="matches-card">
+            <div class="card-heading"><div><div class="section-kicker">YOUR KIND OF PEOPLE</div><h2>Lovely matches <span class="match-count">04</span></h2></div><button class="dots-button" aria-label="More match options">···</button></div>
+            <label class="search-box"><span>⌕</span><input type="search" id="match-search" placeholder="Try “Spanish” or “design”…" /><kbd>⌘ K</kbd></label>
+            <div class="match-filters" aria-label="Filter matches"><button class="filter-chip active" data-filter="all">All <span>4</span></button><button class="filter-chip" data-filter="great">Great fits</button><button class="filter-chip" data-filter="online"><i></i>Online now</button></div>
+            <div class="match-list" id="match-list">
+              <article class="match-row" data-person="maria" data-skills="python portuguese english" data-great="true" data-online="true"><div class="match-avatar maria-avatar">M<i class="online-indicator"></i></div><div class="match-info"><div class="match-name">Maria Oliveira <span class="verified">✓</span></div><div class="match-meta">São Paulo, Brazil <span>·</span> <b>2,140 km</b> <span class="match-online">● Online</span></div><div class="skill-pair"><span class="skill-want">Wants <b>Python</b></span><span class="skill-arrow">↔</span><span class="skill-offer">Offers <b>Portuguese</b></span></div></div><button class="match-action" data-action="message" data-name="Maria" aria-label="Message Maria">↗</button><div class="match-score"><span>✦</span> 98%</div></article>
+              <article class="match-row" data-person="hiro" data-skills="guitar japanese music theory" data-great="true" data-online="false"><div class="match-avatar hiro-avatar">H</div><div class="match-info"><div class="match-name">Hiro Tanaka <span class="verified">✓</span></div><div class="match-meta">Tokyo, Japan <span>·</span> <b>7,711 km</b></div><div class="skill-pair"><span class="skill-want">Wants <b>Guitar</b></span><span class="skill-arrow">↔</span><span class="skill-offer">Offers <b>Music theory</b></span></div></div><button class="match-action" data-action="message" data-name="Hiro" aria-label="Message Hiro">↗</button><div class="match-score"><span>✦</span> 94%</div></article>
+              <article class="match-row" data-person="amelie" data-skills="spanish french illustration" data-great="false" data-online="true"><div class="match-avatar amelie-avatar">A<i class="online-indicator"></i></div><div class="match-info"><div class="match-name">Amélie Laurent <span class="verified">✓</span></div><div class="match-meta">Paris, France <span>·</span> <b>7,989 km</b> <span class="match-online">● Online</span></div><div class="skill-pair"><span class="skill-want">Wants <b>Spanish</b></span><span class="skill-arrow">↔</span><span class="skill-offer">Offers <b>Illustration</b></span></div></div><button class="match-action" data-action="message" data-name="Amélie" aria-label="Message Amélie">↗</button><div class="match-score"><span>✦</span> 87%</div></article>
+              <article class="match-row" data-person="leo" data-skills="photography cooking italian" data-great="false" data-online="false"><div class="match-avatar leo-avatar">L</div><div class="match-info"><div class="match-name">Leo Rossi <span class="verified">✓</span></div><div class="match-meta">Milan, Italy <span>·</span> <b>8,658 km</b></div><div class="skill-pair"><span class="skill-want">Wants <b>Photography</b></span><span class="skill-arrow">↔</span><span class="skill-offer">Offers <b>Italian</b></span></div></div><button class="match-action" data-action="message" data-name="Leo" aria-label="Message Leo">↗</button><div class="match-score"><span>✦</span> 82%</div></article>
+            </div>
+            <div class="matches-foot"><span><i>✳</i> Matches are based on what you can teach &amp; love learning.</span><button class="text-button" data-action="profile">Tune my matches →</button></div>
+          </section>
+        </div>
+        <section class="bottom-grid"><div class="next-session panel"><div class="next-session-art"><span class="session-sun">✳</span><span class="session-ring"></span><span class="session-note">hola!</span><span class="session-plant">〰</span></div><div class="session-copy"><div class="section-kicker">UP NEXT · YOUR FIRST SWAP</div><h3>A little Python, a little Portuguese.</h3><p>With Maria · Tomorrow, 4:30 PM your time</p></div><button class="button button-outline" data-action="session">Get ready <span>↗</span></button></div>
+          <div class="growth-card panel"><div><div class="section-kicker">LOOK HOW FAR YOU’VE GROWN</div><h3>Good at sharing.</h3><p>You’ve helped <strong>3 people</strong> learn something new.</p><button class="text-button" data-view-link="passport">Your passport <span>→</span></button></div><div class="growth-medal"><span>✳</span><small>GOOD<br />EGG</small><i>✧</i></div></div></section>
+        <footer class="app-footer"><span>Made for the things we teach each other. <b>✳</b></span><span>Keep it kind. Keep it curious.</span></footer>
+      </section>
+
+      <section class="content-wrap view-panel hidden" id="tree-view"><div class="subpage-head"><div class="eyebrow"><span class="eyebrow-star">✳</span> YOUR GROWING SELF</div><h1>Every skill starts<br /><span>with a first try.</span></h1><p class="intro">Your little forest of things you know and things you’re growing.</p></div><div class="tree-summary panel"><div><div class="section-kicker">YOUR SKILL GARDEN</div><h2>Look at you go, Jamie.</h2><p>Each session plants a seed. Keep showing up, and watch it grow.</p></div><div class="xp-pill">✳ <strong id="xp-value">240</strong> XP</div></div><div class="skill-tree-grid" id="skill-tree-grid"></div><div class="tree-badges panel"><div><div class="section-kicker">LITTLE MILESTONES</div><h2>Things worth celebrating.</h2></div><div class="badge-list"><div class="badge-item"><span class="badge-icon badge-sun">✳</span><strong>First hello</strong><small>Your first swap</small></div><div class="badge-item"><span class="badge-icon badge-heart">♥</span><strong>Good egg</strong><small>3 lovely reviews</small></div><div class="badge-item locked"><span class="badge-icon">✧</span><strong>World traveler</strong><small>Swap with 5 countries</small></div><div class="badge-item locked"><span class="badge-icon">♧</span><strong>Growing daily</strong><small>A 14 day streak</small></div></div></div></section>
+
+      <section class="content-wrap view-panel hidden" id="passport-view"><div class="eyebrow"><span class="eyebrow-star">✳</span> YOUR STORY, BEAUTIFULLY TOLD</div><h1>A passport full<br /><span>of possibility.</span></h1><p class="intro">A little record of what we’ve shared. Yours to take anywhere.</p><div class="passport-shell"><div class="passport-top"><div class="passport-stamp">✳<small>GOOD THINGS<br />ARE SHARED</small></div><div class="passport-label">SKILL SWAP<br />PASSPORT <small>EST. 2025 · VOL. 001</small></div><div class="passport-decoration">✦</div></div><div class="passport-main"><div class="passport-person"><span class="avatar passport-avatar">J</span><div><span class="passport-micro">THIS PASSPORT BELONGS TO</span><h2>Jamie Rivera</h2><span class="passport-location">✳ &nbsp;Seattle, Washington</span></div></div><div class="passport-stats"><div><strong id="passport-shares">3</strong><span>sessions shared</span></div><div><strong>2</strong><span>skills growing</span></div><div><strong>3</strong><span>countries met</span></div><div><strong>4.9<span>★</span></strong><span>trust score</span></div></div><div class="passport-split"><div><span class="passport-micro">I’VE SHARED</span><div class="passport-tags"><span>✦ Creative writing</span><span>✦ English conversation</span><span>✦ Photography basics</span></div></div><div><span class="passport-micro">I’M GROWING</span><div class="passport-tags growing"><span>↗ Python</span><span>↗ Guitar</span><span>↗ Spanish</span></div></div></div><div class="passport-countries"><span class="passport-micro">FRIENDS AROUND THE WORLD</span><div class="country-row"><span>🇧🇷 <b>Brazil</b></span><span>🇫🇷 <b>France</b></span><span>🇯🇵 <b>Japan</b></span><span class="countries-art">✺ ✳ ✧</span></div></div></div><div class="passport-bottom"><span>Curiosity looks good on everyone.</span><button class="button button-dark" id="share-passport">↗ Share my passport</button></div></div><div class="share-success hidden" id="share-success">✳ &nbsp;Your passport link is ready to share. <span id="passport-link"></span></div></section>
+
+      <section class="content-wrap view-panel hidden" id="sessions-view"><div class="eyebrow"><span class="eyebrow-star">✳</span> SHOW UP, LEARN SOMETHING</div><h1>A little time.<br /><span>A lot of learning.</span></h1><p class="intro">Your sessions are a place for curiosity, not perfection.</p><div class="sessions-top"><div class="session-stat panel"><span class="section-kicker">TIME SHARED</span><strong>3 <small>hrs</small></strong><span>That’s three hours of knowing each other better.</span></div><div class="session-stat panel"><span class="section-kicker">UP NEXT</span><strong>1 <small>swap</small></strong><span>One lovely plan on the horizon.</span></div></div><div class="session-list-heading"><h2>Coming up</h2><span>ALL TIMES LOCAL TO YOU · SEATTLE</span></div><div class="scheduled-session panel"><div class="date-tile"><span>JUN</span><strong>21</strong><span>SAT</span></div><div class="scheduled-info"><span class="session-tag">✳ FIRST SWAP</span><h3>Python for Portuguese</h3><p><span class="match-avatar maria-avatar mini-avatar">M</span> Maria Oliveira <span>·</span> 45 minutes <span>·</span> Tomorrow, 4:30 PM</p></div><button class="button button-dark" data-action="session">Open session room <span>↗</span></button></div><div class="past-session panel"><div class="past-icon">✧</div><div><h3>Your story is just beginning.</h3><p>After your first swap, the little moments you share will find a home here.</p></div></div></section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop hidden" id="modal-backdrop"><section class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="Close">×</button><div id="modal-content"></div></section></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
